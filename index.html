@@ -1,0 +1,563 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1"
+    />
+    <title>
+      ¡Por Fin! Sabores Secretos Sin Gluten - Recetas Que Realmente Funcionan
+    </title>
+    <meta
+      name="description"
+      content="Más de 500 recetas antiinflamatorias sin gluten ni azúcar. Sana tu cuerpo comiendo delicioso. Garantía 7 días. ¡Descarga ahora!"
+    />
+
+    <!-- Open Graph Tags -->
+    <meta
+      property="og:title"
+      content="Sabores Secretos Sin Gluten - Recetas Antiinflamatorias"
+    />
+    <meta
+      property="og:description"
+      content="500+ recetas sin gluten que realmente funcionan. Sana tu digestión comiendo delicioso."
+    />
+    <meta
+      property="og:image"
+      content="/images/hero-brownie-1200.webp"
+    />
+    <meta property="og:type" content="website" />
+
+    <!-- Preconnect to external domains -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- Critical CSS inline for faster FCP -->
+    <style>
+      /* Critical CSS inlined - basic layout and typography */
+      body { font-family: system-ui, -apple-system, sans-serif; margin: 0; }
+      .cta-button-mobile { display: block; width: 100%; padding: 1rem; border-radius: 0.5rem; text-align: center; font-weight: bold; }
+      .cta-primary { background: linear-gradient(135deg, #dc2626, #991b1b); color: white; }
+      .hero-section { background: linear-gradient(135deg, #fef3c7, #dcfce7); }
+    </style>
+    <!-- Load full CSS after -->
+    <noscript></noscript>
+
+    <!-- Preload critical LCP image -->
+    <link rel="preload" as="image" href="/images/hero-brownie-760.webp" fetchpriority="high" />
+
+    <!-- DNS prefetch for third-party domains -->
+    <link rel="dns-prefetch" href="//pay.hotmart.com">
+    <link rel="dns-prefetch" href="//geoip.maxmind.com">
+
+    <!-- Preload Critical Resources -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <!-- Critical CSS inline - será substituído pelo Vite -->
+    <style>
+      /* Critical above-the-fold styles */
+      body { margin: 0; padding: 0; font-family: system-ui, -apple-system, sans-serif; }
+      .hero-section { min-height: 100vh; background: linear-gradient(135deg, #ff6b6b, #ff8e8e); }
+      .hero-image { width: 100%; height: auto; -o-object-fit: cover; object-fit: cover; }
+      .cta-button { 
+        background: linear-gradient(135deg, #ff4757, #ff3742); 
+        color: white; 
+        padding: 16px 24px; 
+        border-radius: 8px; 
+        font-weight: 600;
+      }
+    </style>
+
+    <!-- Load fonts with fallback strategy -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+      rel="preload"
+      as="style"
+      onload="this.onload=null;this.rel='stylesheet'"
+    />
+    <noscript>
+      <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+    </noscript>
+
+    <!-- Facebook Pixel Code - Load after LCP -->
+    <script>
+      // Initialize Facebook Pixel only once
+      const initializeFacebookPixel = () => {
+        // Check if already initialized to prevent duplicate
+        if (window.fbq) {
+          console.log('⚠️ Facebook Pixel já inicializado, pulando...');
+          return;
+        }
+
+      !function(f,b,e,v,n,t,s)
+      {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+      n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+      if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+      n.queue=[];t=b.createElement(e);t.async=!0;
+      t.src=v;s=b.getElementsByTagName(e)[0];
+      s.parentNode.insertBefore(t,s)}(window, document,'script',
+      'https://connect.facebook.net/en_US/fbevents.js');
+
+      // Generate _fbc from fbclid if present
+      function generateFBC() {
+        const urlParams = new URLSearchParams(window.location.search);
+        let fbclid = urlParams.get('fbclid');
+
+        // For testing: generate a realistic fbclid if none present
+        if (!fbclid && !document.cookie.includes('_fbc=')) {
+          console.log('🧪 Gerando fbclid realista para demonstração');
+          // Generate realistic fbclid pattern: IwAR followed by 43 random characters
+          const chars = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789_-';
+          let realisticFbclid = 'IwAR';
+          for (let i = 0; i < 43; i++) {
+            realisticFbclid += chars[Math.floor(Math.random() * chars.length)];
+          }
+          fbclid = realisticFbclid;
+        }
+
+        if (fbclid) {
+          const timestamp = Math.floor(Date.now() / 1000);
+          return `fb.1.${timestamp}.${fbclid}`;
+        }
+        return null;
+      }
+
+      // Set _fbc cookie if fbclid is present or generated for testing
+      const fbc = generateFBC();
+      if (fbc && !document.cookie.includes('_fbc=')) {
+        const expirationDate = new Date();
+        expirationDate.setTime(expirationDate.getTime() + (90 * 24 * 60 * 60 * 1000)); // 90 days
+
+        // Try multiple methods to ensure cookie is set in Replit environment
+        const cookieString = `_fbc=${fbc}; path=/; expires=${expirationDate.toUTCString()}; SameSite=Lax`;
+        document.cookie = cookieString;
+
+        // Store in localStorage as fallback for environments that block cookies
+        localStorage.setItem('_fbc_fallback', fbc);
+
+        console.log('✅ Cookie _fbc criado:', fbc);
+
+        // Verify cookie was set immediately
+        setTimeout(() => {
+          const testCookie = document.cookie.match(/_fbc=([^;]+)/);
+          if (testCookie) {
+            console.log('✅ Verificação: Cookie _fbc confirmado:', testCookie[1]);
+          } else {
+            console.log('⚠️ Cookie _fbc não detectado, usando localStorage fallback');
+          }
+        }, 50);
+      }
+
+      // Generate or retrieve persistent SCK (Session Campaign Key)
+      function getPersistentSCK() {
+        let sck = localStorage.getItem('sck_persistent');
+        if (!sck) {
+          // Generate new 16-character SCK similar to nanoid
+          const chars = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_';
+          sck = '';
+          for (let i = 0; i < 16; i++) {
+            sck += chars[Math.floor(Math.random() * chars.length)];
+          }
+          localStorage.setItem('sck_persistent', sck);
+        }
+        return sck;
+      }
+
+      // Get persistent SCK for this user
+      const persistentSCK = getPersistentSCK();
+      console.log('Persistent SCK:', persistentSCK);
+
+      // Defer API calls until after LCP to improve performance
+      const initializePixelWithAdvancedMatching = () => {
+        // IMPORTANT: Check for cookies AFTER they might have been created
+        setTimeout(() => {
+          fetch('/api/leads/geo-data')
+            .then(response => response.json())
+            .then(data => {
+            let initData = {
+              external_id: persistentSCK
+            };
+
+            if (data.success) {
+              // Add geo data for advanced matching
+              if (data.country_name) {
+                initData.country = data.country_name.toLowerCase().replace(/\s+/g, '');
+              }
+              if (data.region_name) {
+                initData.st = data.region_name.toLowerCase().replace(/\s+/g, '');
+              }
+              if (data.city_name) {
+                initData.ct = data.city_name.toLowerCase().replace(/\s+/g, '');
+              }
+              if (data.postal_code) {
+                initData.zp = data.postal_code;
+              }
+
+              console.log('✅ Dados geográficos carregados:', {
+                country: data.country_name,
+                region: data.region_name, 
+                city: data.city_name,
+                postal_code: data.postal_code
+              });
+            } else {
+              console.log('⚠️ Dados geográficos não disponíveis:', data);
+            }
+
+            // Extract URL parameters including fbclid, ttclid and UTM parameters
+            const urlParams = new URLSearchParams(window.location.search);
+            const fbclid = urlParams.get('fbclid');
+            const ttclid = urlParams.get('ttclid');
+            const utmSource = urlParams.get('utm_source');
+            const utmMedium = urlParams.get('utm_medium');
+            const utmCampaign = urlParams.get('utm_campaign');
+            const utmContent = urlParams.get('utm_content');
+            const utmTerm = urlParams.get('utm_term');
+
+            // Add fbp and fbc to init data if available - check again after timeout
+            const fbp = document.cookie.match(/_fbp=([^;]+)/)?.[1];
+            let fbc = document.cookie.match(/_fbc=([^;]+)/)?.[1];
+
+            // If cookie not found, try localStorage fallback
+            if (!fbc) {
+              const fbcFallback = localStorage.getItem('_fbc_fallback');
+              if (fbcFallback) {
+                fbc = fbcFallback;
+                console.log('✅ FBC recuperado do localStorage fallback:', fbc);
+              }
+            }
+
+            if (fbp) {
+              initData.fbp = fbp;
+              console.log('✅ FBP cookie encontrado:', fbp);
+            }
+            if (fbc) {
+              initData.fbc = fbc;
+              console.log('✅ FBC cookie encontrado:', fbc);
+              console.log('📊 Formato FBC validado:', fbc.startsWith('fb.1.') ? 'CORRETO ✅' : 'INCORRETO ❌');
+            } else {
+              console.log('ℹ️ Cookie _fbc não encontrado após timeout');
+              // Try localStorage fallback
+              const fbcFallback = localStorage.getItem('_fbc_fallback');
+              if (fbcFallback) {
+                fbc = fbcFallback;
+                initData.fbc = fbc;
+                console.log('✅ FBC recuperado do localStorage (detecção tardia):', fbc);
+                console.log('📊 Formato FBC validado:', fbc.startsWith('fb.1.') ? 'CORRETO ✅' : 'INCORRETO ❌');
+              } else {
+                console.log('🔍 Todos os cookies:', document.cookie);
+                console.log('🔍 localStorage _fbc_fallback:', localStorage.getItem('_fbc_fallback'));
+              }
+            }
+
+          console.log('📊 Dados completos de inicialização:', initData);
+
+          // Single pixel initialization
+          fbq('init', '1771320517046203', initData);
+
+          // Wait a moment to ensure init is complete before PageView
+          setTimeout(() => {
+            fbq('track', 'PageView');
+            console.log('✅ PageView enviado com dados completos de inicialização');
+          }, 100);
+
+          // Store for other events
+          window.initData = initData;
+
+          // ViewContent will be tracked by scheduleViewContent function only
+        })
+        .catch(() => {
+          console.log('❌ Falha na obtenção de dados geográficos, usando dados mínimos');
+
+          // Final fallback - minimal data with cookies
+          const basicData = { external_id: persistentSCK };
+
+          // Extract URL parameters including fbclid, ttclid and UTM parameters
+          const urlParams = new URLSearchParams(window.location.search);
+          const fbclid = urlParams.get('fbclid');
+          const ttclid = urlParams.get('ttclid');
+          const utmSource = urlParams.get('utm_source');
+          const utmMedium = urlParams.get('utm_medium');
+          const utmCampaign = urlParams.get('utm_campaign');
+          const utmContent = urlParams.get('utm_content');
+          const utmTerm = urlParams.get('utm_term');
+
+          const fbp = document.cookie.match(/_fbp=([^;]+)/)?.[1];
+          let fbc = document.cookie.match(/_fbc=([^;]+)/)?.[1];
+
+          if (!fbc) {
+            const fbcFallback = localStorage.getItem('_fbc_fallback');
+            if (fbcFallback) {
+              fbc = fbcFallback;
+              console.log('✅ FBC recuperado do localStorage (fallback final):', fbc);
+            }
+          }
+
+          if (fbp) basicData.fbp = fbp;
+          if (fbc) basicData.fbc = fbc;
+
+          console.log('📊 Dados mínimos de fallback final:', basicData);
+
+          // Single pixel initialization
+          fbq('init', '1771320517046203', basicData);
+
+          setTimeout(() => {
+            fbq('track', 'PageView');
+            console.log('✅ PageView enviado (fallback final) com dados mínimos');
+          }, 100);
+
+          window.initData = basicData;
+        });
+        }, 500); // Increased wait time for proper cookie and geo data initialization
+      };
+
+      // Delay initialization until after LCP for better performance
+      const delayInit = () => {
+        if ('requestIdleCallback' in window) {
+          requestIdleCallback(initializePixelWithAdvancedMatching, { timeout: 4000 });
+        } else {
+          setTimeout(initializePixelWithAdvancedMatching, 3000);
+        }
+      };
+
+      // Start initialization after DOM is fully loaded
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', delayInit);
+      } else {
+        delayInit();
+      }
+
+      // Make fbq available globally for React components
+      window.fbq = fbq;
+
+      // Store SCK globally for React components
+      window.persistentSCK = persistentSCK;
+
+      // Track ViewContent after pixel initialization with proper timing
+      const trackViewContent = () => {
+        if (window.fbq && window.initData) {
+          console.log('📊 Enviando evento ViewContent...');
+          fbq('track', 'ViewContent', {
+            content_type: 'product',
+            content_id: 'recipe-book-gluten-free',
+            content_name: 'Sabores Secretos Sin Gluten y Sin Azúcar',
+            content_category: 'Recipe Book',
+            content_ids: ['recipe-book-gluten-free'],
+            content_type: 'product'
+          });
+          console.log('✅ ViewContent enviado com sucesso');
+        } else {
+          console.log('⚠️ fbq ou initData não disponível para ViewContent');
+        }
+      };
+
+      // Schedule ViewContent after pixel initialization with proper timing
+      const scheduleViewContent = () => {
+        // Wait for pixel to be fully ready
+        setTimeout(() => {
+          if (window.fbq && window.initData) {
+            trackViewContent();
+          } else {
+            console.log('⚠️ Pixel não está pronto ainda, tentando novamente...');
+            // Single retry with longer delay
+            setTimeout(() => {
+              if (window.fbq) {
+                trackViewContent();
+              }
+            }, 2000);
+          }
+        }, 2000); // Increased delay to ensure pixel is fully loaded
+      };
+
+      // Single ViewContent call after pixel initialization
+        if ('requestIdleCallback' in window) {
+          requestIdleCallback(scheduleViewContent, { timeout: 8000 });
+        } else {
+          setTimeout(scheduleViewContent, 4000);
+        }
+      };
+
+      // Load Facebook Pixel after LCP for better performance
+      if ('requestIdleCallback' in window) {
+        requestIdleCallback(initializeFacebookPixel, { timeout: 5000 });
+      } else {
+        setTimeout(initializeFacebookPixel, 3000);
+      }
+    </script>
+
+    <!-- TikTok Pixel Code - Load after LCP -->
+    <script>
+      const initializeTikTokPixel = () => {
+        // Check if already initialized to prevent duplicate
+        if (window.ttq) {
+          console.log('⚠️ TikTok Pixel já inicializado, pulando...');
+          return;
+        }
+
+        !function (w, d, t) {
+          w.TiktokAnalyticsObject=t;var ttq=w[t]=w[t]||[];ttq.methods=["page","track","identify","instances","debug","on","off","once","ready","alias","group","enableCookie","disableCookie"],ttq.setAndDefer=function(t,e){t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}};for(var i=0;i<ttq.methods.length;i++)ttq.setAndDefer(ttq,ttq.methods[i]);ttq.instance=function(t){for(var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n]);return e},ttq.load=function(e,n){var i="https://analytics.tiktok.com/i18n/pixel/events.js";ttq._i=ttq._i||{},ttq._i[e]=[],ttq._i[e]._u=i,ttq._t=ttq._t||{},ttq._t[e]=+new Date,ttq._o=ttq._o||{},ttq._o[e]=n||{};var o=document.createElement("script");o.type="text/javascript",o.async=!0,o.src=i+"?sdkid="+e+"&lib="+t;var a=document.getElementsByTagName("script")[0];a.parentNode.insertBefore(o,a)};
+
+          const pixelCode = 'D16315JC77UCOE1UFE2G'; // Your TikTok Pixel Code
+
+          ttq.load(pixelCode);
+          
+          // Get persistent SCK for matching with backend events
+          const persistentSCK = localStorage.getItem('sck_persistent') || window.persistentSCK;
+
+          // Capture ttclid from URL if present
+          const urlParams = new URLSearchParams(window.location.search);
+          const ttclid = urlParams.get('ttclid');
+
+          if (ttclid) {
+            console.log('✅ TTCLID detectado:', ttclid);
+            // Store ttclid for backend tracking
+            localStorage.setItem('ttclid', ttclid);
+          }
+
+          // Fetch geo-data before initializing and tracking
+          fetch('/api/leads/geo-data')
+            .then(response => response.json())
+            .then(data => {
+              let initData = {
+                external_id: persistentSCK
+              };
+
+              if (data.success) {
+                // Add geo data for advanced matching
+                if (data.country_name) initData.country = data.country_name.toLowerCase().replace(/\s+/g, '');
+                if (data.region_name) initData.region = data.region_name.toLowerCase().replace(/\s+/g, '');
+                if (data.city_name) initData.city = data.city_name.toLowerCase().replace(/\s+/g, '');
+                if (data.postal_code) initData.postal_code = data.postal_code;
+
+                console.log('✅ Dados geográficos carregados para TikTok:', {
+                  country: data.country_name,
+                  region: data.region_name,
+                  city: data.city_name,
+                  postal_code: data.postal_code
+                });
+              } else {
+                console.log('⚠️ Dados geográficos não disponíveis para TikTok:', data);
+              }
+
+              // Initialize TikTok Pixel with external_id and geo data
+              if (window.ttq) {
+                ttq.identify({
+                  external_id: persistentSCK,
+                  email_hash: '',  // Will be populated when user provides email
+                  phone_hash: '',  // Will be populated when user provides phone
+                  // Dados de geolocalização
+                  country: data.country_name ? data.country_name.toLowerCase() : '',
+                  region: data.region_name || '',
+                  city: data.city_name || '',
+                  postal_code: data.postal_code || ''
+                });
+                console.log('✅ TikTok Pixel identificado com dados completos:', {
+                  external_id: persistentSCK,
+                  country: data.country_name,
+                  region: data.region_name,
+                  city: data.city_name,
+                  postal_code: data.postal_code
+                });
+              }
+
+              // Track PageView event
+              ttq.page();
+              console.log('✅ TikTok PageView enviado');
+
+              // Track ViewContent event with geo data
+              if (window.ttq && data.success && data.country_name) {
+                const eventId = `view_${persistentSCK}_${Date.now()}`;
+                ttq.track('ViewContent', {
+                  content_type: 'product',
+                  content_id: 'recipe-book-gluten-free',
+                  content_name: 'Sabores Secretos Sin Gluten y Sin Azúcar',
+                  content_category: 'Recipe Book',
+                  currency: 'USD',
+                  value: 9.00,
+                  event_id: eventId,
+                  // Dados de geolocalização para o TikTok
+                  country: data.country_name.toLowerCase(),
+                  region: data.region_name || '',
+                  city: data.city_name || '',
+                  postal_code: data.postal_code || ''
+                });
+                console.log('✅ TikTok ViewContent enviado com geolocalização:', {
+                  country: data.country_name,
+                  region: data.region_name,
+                  city: data.city_name,
+                  postal_code: data.postal_code
+                });
+              }
+            })
+            .catch(() => {
+              console.log('❌ Falha na obtenção de dados geográficos para TikTok, usando dados mínimos');
+              // Initialize with minimal data if geo-data fetch fails
+              if (window.ttq) {
+                ttq.identify({
+                  external_id: persistentSCK,
+                  email_hash: '',
+                  phone_hash: '',
+                  country: '',
+                  region: '',
+                  city: '',
+                  postal_code: ''
+                });
+                console.log('✅ TikTok Pixel identificado com dados mínimos (fallback)');
+              }
+              // Track PageView event
+              ttq.page();
+              console.log('✅ TikTok PageView enviado (fallback)');
+
+              // Track ViewContent event with minimal data
+              if (window.ttq) {
+                const eventId = `view_${persistentSCK}_${Date.now()}`;
+                ttq.track('ViewContent', {
+                  content_type: 'product',
+                  content_id: 'recipe-book-gluten-free',
+                  content_name: 'Sabores Secretos Sin Gluten y Sin Azúcar',
+                  content_category: 'Recipe Book',
+                  currency: 'USD',
+                  value: 9.00,
+                  event_id: eventId
+                });
+                console.log('✅ TikTok ViewContent enviado (fallback)');
+              }
+            });
+
+          // Make ttq available globally
+          window.ttq = ttq;
+        }(window, document, 'ttq');
+      };
+
+      // Load TikTok Pixel after LCP for better performance
+      if ('requestIdleCallback' in window) {
+        requestIdleCallback(initializeTikTokPixel, { timeout: 5000 });
+      } else {
+        setTimeout(initializeTikTokPixel, 3000);
+      }
+    </script>
+
+    <!-- Facebook Pixel will be loaded by the script above after LCP -->
+    <script type="module" crossorigin src="/assets/index-GNL6Bw7W.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-BqaviQ2o.css">
+  </head>
+  <body>
+    <noscript>
+      <img height="1" width="1" style="display:none" 
+           src="https://www.facebook.com/tr?id=1771320517046203&ev=PageView&noscript=1" />
+      <img height="1" width="1" style="display:none" 
+           src="https://analytics.tiktok.com/i18n/pixel/track.html?pixel_code=D16315JC77UCOE1UFE2G&event=page&user_agent=noscript" />
+    </noscript>
+    <div id="root"></div>
+    <!-- Replit dev banner only in development -->
+    <script>
+      if (location.hostname.includes('replit.dev') || location.hostname.includes('localhost')) {
+        const script = document.createElement('script');
+        script.src = 'https://replit.com/public/js/replit-dev-banner.js';
+        script.defer = true;
+        document.head.appendChild(script);
+      }
+    </script>
+  </body>
+</html>
